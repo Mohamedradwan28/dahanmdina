@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لمسات المدينة | تصميم وتركيب الجبس بورد والديكور والمجالس بالمدينة المنورة</title>
+    <meta name="description" content="أفضل معلم جبس بورد وديكور ودهانات وتصميم مجالس وقواعد بالمدينة المنورة. دقة في التنفيذ وجودة عالية. اتصل الآن: 0594469573">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Cairo & Tajawal -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: {
+                            DEFAULT: '#0f172a',
+                            light: '#1e293b',
+                            dark: '#090d16'
+                        },
+                        gold: {
+                            DEFAULT: '#c59d5f',
+                            light: '#d8b780',
+                            dark: '#a37f46'
+                        },
+                        cream: '#f9f7f2'
+                    },
+                    fontFamily: {
+                        cairo: ['Cairo', 'sans-serif'],
+                        tajawal: ['Tajawal', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Tajawal', sans-serif;
+            background-color: #f9f7f2;
+            color: #0f172a;
+            scroll-behavior: smooth;
+        }
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Cairo', sans-serif;
+        }
+        .hero-bg {
+            background: linear-gradient(rgba(15, 23, 42, 0.78), rgba(15, 23, 42, 0.85)),
+                        url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;
+        }
+        .pulse-gold {
+            box-shadow: 0 0 0 0 rgba(197, 157, 95, 0.7);
+            animation: pulse-g 2s infinite;
+        }
+        @keyframes pulse-g {
+            0% { transform: scale(0.96); box-shadow: 0 0 0 0 rgba(197, 157, 95, 0.7); }
+            70% { transform: scale(1); box-shadow: 0 0 0 14px rgba(197, 157, 95, 0); }
+            100% { transform: scale(0.96); box-shadow: 0 0 0 0 rgba(197, 157, 95, 0); }
+        }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+
+    <!-- Navbar -->
+    <header class="bg-navy/95 backdrop-blur-md text-white sticky top-0 z-50 border-b border-gold/20 shadow-lg">
+        <div class="container mx-auto px-4 py-3 flex items-center justify-between">
+            <a href="#home" class="flex items-center gap-3">
+                <div class="w-11 h-11 rounded-lg bg-gold flex items-center justify-center text-navy text-xl font-bold shadow">
+                    <i class="fa-solid fa-crown"></i>
+                </div>
+                <div>
+                    <h1 class="text-lg md:text-xl font-bold leading-tight text-white">لمسات المدينة</h1>
+                    <p class="text-xs text-gold-light">للجبس بورد والديكور والمجالس</p>
+                </div>
+            </a>
+
+            <!-- Desktop Nav -->
+            <nav class="hidden lg:flex items-center gap-7 text-sm font-medium">
+                <a href="#home" class="hover:text-gold transition">الرئيسية</a>
+                <a href="#services" class="hover:text-gold transition">خدماتنا</a>
+                <a href="#portfolio" class="hover:text-gold transition">معرض الأعمال</a>
+                <a href="#articles" class="hover:text-gold transition">المقالات والنصائح</a>
+                <a href="#contact" class="hover:text-gold transition">تواصل معنا</a>
+            </nav>
+
+            <!-- CTA Button -->
+            <div class="flex items-center gap-3">
+                <a href="tel:0594469573" class="bg-gold hover:bg-gold-dark text-navy font-bold px-4 py-2 rounded-lg text-sm flex items-center gap-2 transition shadow">
+                    <i class="fa-solid fa-phone-volume"></i>
+                    <span dir="ltr">0594469573</span>
+                </a>
+                <button id="mobile-menu-btn" class="lg:hidden text-2xl text-gold p-1" aria-label="القائمة">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-navy-light border-t border-gold/20 px-4 py-4 space-y-3 text-sm">
+            <a href="#home" class="block hover:text-gold py-1">الرئيسية</a>
+            <a href="#services" class="block hover:text-gold py-1">خدماتنا</a>
+            <a href="#portfolio" class="block hover:text-gold py-1">معرض الأعمال</a>
+            <a href="#articles" class="block hover:text-gold py-1">المقالات والنصائح</a>
+            <a href="#contact" class="block hover:text-gold py-1">تواصل معنا</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-bg text-white min-h-[85vh] flex items-center relative">
+        <div class="container mx-auto px-4 py-20">
+            <div class="max-w-3xl">
+                <span class="inline-block bg-gold/20 border border-gold text-gold-light px-4 py-1.5 rounded-full text-sm font-semibold mb-5">
+                    <i class="fa-solid fa-location-dot ml-1"></i> خدمة شاملة داخل المدينة المنورة
+                </span>
+                <h2 class="text-3xl md:text-5xl font-extrabold leading-tight mb-6">
+                    تصميم وتنفيذ <span class="text-gold">الجبس بورد</span> والديكورات العصرية <span class="text-gold">والمجالس الفاخرة</span>
+                </h2>
+                <p class="text-gray-200 text-lg md:text-xl leading-relaxed mb-8">
+                    نحول مساحتك إلى تحفة فنية تجمع بين الفخامة والدقة الهندسية. متخصصون في تركيب الأسقف المعلقة، الدهانات الحديثة، بديل الرخام والخشب، وتصميم المجالس والقواعد العربية والمودرن بأعلى جودة وأفضل الأسعار.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="tel:0594469573" class="bg-gold hover:bg-gold-dark text-navy font-bold px-7 py-3.5 rounded-xl flex items-center gap-2 transition shadow-lg">
+                        <i class="fa-solid fa-phone"></i>
+                        اتصل الآن: <span dir="ltr">0594469573</span>
+                    </a>
+                    <a href="https://wa.me/966594469573" target="_blank" rel="noopener" class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-7 py-3.5 rounded-xl flex items-center gap-2 transition shadow-lg">
+                        <i class="fa-brands fa-whatsapp text-xl"></i>
+                        تواصل واتساب
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-cream">
+        <div class="container mx-auto px-4">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-gold font-bold text-sm tracking-wider">ماذا نقدم لك؟</span>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-navy mt-2 mb-4">خدماتنا المتكاملة في المدينة المنورة</h2>
+                <div class="w-20 h-1 bg-gold mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Service 1 -->
+                <div class="bg-white rounded-2xl p-6 shadow-md hover:shadow-xl transition border border-gold/10 group">
+                    <div class="w-14 h-14 rounded-xl bg-navy text-gold flex items-center justify-center text-2xl mb-5 group-hover:bg-gold group-hover:text-navy transition">
+                        <i class="fa-solid fa-layer-group"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy mb-3">جبس بورد وأسقف معلقة</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        تركيب كافة أشكال الأسقف المعلقة، الشرائط المضيئة، الإضاءة المخفية، ومكتبات التلفزيون بتصاميم عصرية ومقاومة للرطوبة.
+                    </p>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bg-white rounded-2xl p-6 shadow-md hover:shadow-xl transition border border-gold/10 group">
+                    <div class="w-14 h-14 rounded-xl bg-navy text-gold flex items-center justify-center text-2xl mb-5 group-hover:bg-gold group-hover:text-navy transition">
+                        <i class="fa-solid fa-couch"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy mb-3">تصميم مجالس وقواعد</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        تنفيذ المجالس العربية والمودرن والقواعد الفاخرة بما يتناسب مع المساحة والذوق الرفيع مع تناسق الألوان والديكور.
+                    </p>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-white rounded-2xl p-6 shadow-md hover:shadow-xl transition border border-gold/10 group">
+                    <div class="w-14 h-14 rounded-xl bg-navy text-gold flex items-center justify-center text-2xl mb-5 group-hover:bg-gold group-hover:text-navy transition">
+                        <i class="fa-solid fa-paint-roller"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy mb-3">دهانات داخلية وخارجية</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        تنفيذ جميع أنواع الدهانات الحديثة (جوتن، الجزيرة) والدهانات الديكورية مثل الفلفت والروعة والتعتيق بدقة عالية.
+                    </p>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="bg-white rounded-2xl p-6 shadow-md hover:shadow-xl transition border border-gold/10 group">
+                    <div class="w-14 h-14 rounded-xl bg-navy text-gold flex items-center justify-center text-2xl mb-5 group-hover:bg-gold group-hover:text-navy transition">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-navy mb-3">بديل الرخام والخشب</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        تكسية الجدران وخلفيات التلفاز بألواح بديل الرخام وبديل الخشب الفاخرة وإطارات الفوم والبانوهات لإضافة لمسة ملكية.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center max-w-2xl mx-auto mb-10">
+                <span class="text-gold font-bold text-sm tracking-wider">أعمالنا</span>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-navy mt-2 mb-4">معرض الأعمال والنماذج</h2>
+                <div class="w-20 h-1 bg-gold mx-auto rounded-full"></div>
+            </div>
+
+            <!-- Filter Buttons -->
+            <div class="flex flex-wrap justify-center gap-3 mb-10">
+                <button class="filter-btn active bg-navy text-white px-5 py-2 rounded-full text-sm font-bold transition" data-filter="all">الكل</button>
+                <button class="filter-btn bg-gray-100 hover:bg-gold hover:text-navy text-navy px-5 py-2 rounded-full text-sm font-bold transition" data-filter="gypsum">جبس بورد</button>
+                <button class="filter-btn bg-gray-100 hover:bg-gold hover:text-navy text-navy px-5 py-2 rounded-full text-sm font-bold transition" data-filter="majlis">مجالس وقواعد</button>
+                <button class="filter-btn bg-gray-100 hover:bg-gold hover:text-navy text-navy px-5 py-2 rounded-full text-sm font-bold transition" data-filter="paint">دهانات وديكور</button>
+            </div>
+
+            <!-- Portfolio Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="portfolio-grid">
+                <div class="portfolio-item group relative overflow-hidden rounded-2xl shadow-md h-72" data-category="gypsum">
+                    <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=80"
+                         onerror="this.src='https://placehold.co/800x600/0f172a/c59d5f?text=جبس+بورد+وإضاءة+مخفية'"
+                         alt="جبس بورد مع إضاءة مخفية" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-navy/90 via-navy/30 to-transparent flex flex-col justify-end p-5 text-white">
+                        <span class="text-xs text-gold-light font-semibold">جبس بورد</span>
+                        <h3 class="text-lg font-bold">سقف معلق مع إضاءة مخفية فاخرة</h3>
+                    </div>
+                </div>
+
+                <div class="portfolio-item group relative overflow-hidden rounded-2xl shadow-md h-72" data-category="majlis">
+                    <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800&q=80"
+                         onerror="this.src='https://placehold.co/800x600/0f172a/c59d5f?text=مجلس+مودرن+فاخر'"
+                         alt="مجلس مودرن فاخر" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-navy/90 via-navy/30 to-transparent flex flex-col justify-end p-5 text-white">
+                        <span class="text-xs text-gold-light font-semibold">مجالس وقواعد</span>
+                        <h3 class="text-lg font-bold">تصميم مجلس استقبال عصري</h3>
+                    </div>
+                </div>
+
+                <div class="portfolio-item group relative overflow-hidden rounded-2xl shadow-md h-72" data-category="paint">
+                    <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=800&q=80"
+                         onerror="this.src='https://placehold.co/800x600/0f172a/c59d5f?text=دهانات+وديكور+داخلي'"
+                         alt="دهانات وديكور داخلي" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-navy/90 via-navy/30 to-transparent flex flex-col justify-end p-5 text-white">
+                        <span class="text-xs text-gold-light font-semibold">دهانات وديكور</span>
+                        <h3 class="text-lg font-bold">تناسق الدهانات الهادئة مع الأثاث</h3>
+                    </div>
+                </div>
+
+                <div class="portfolio-item group relative overflow-hidden rounded-2xl shadow-md h-72" data-category="gypsum">
+                    <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=800&q=80"
+                         onerror="this.src='https://placehold.co/800x600/0f172a/c59d5f?text=مكتبة+تلفزيون+جبس'"
+                         alt="ديكور جداري وجبس بورد" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-navy/90 via-navy/30 to-transparent flex flex-col justify-end p-5 text-white">
+                        <span class="text-xs text-gold-light font-semibold">جبس بورد</span>
+                        <h3 class="text-lg font-bold">خلفية تلفزيون ببديل الرخام والجبس</h3>
+                    </div>
+                </div>
+
+                <div class="portfolio-item group relative overflow-hidden rounded-2xl shadow-md h-72" data-category="majlis">
+                    <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=80"
+                         onerror="this.src='https://placehold.co/800x600/0f172a/c59d5f?text=قاعدة+ومجلس+عربي'"
+                         alt="قاعدة ومجلس عائلي" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-navy/90 via-navy/30 to-transparent flex flex-col justify-end p-5 text-white">
+                        <span class="text-xs text-gold-light font-semibold">مجالس وقواعد</span>
+                        <h3 class="text-lg font-bold">قاعدة عائلية مريحة بتفاصيل ذهبية</h3>
+                    </div>
+                </div>
+
+                <div class="portfolio-item group relative overflow-hidden rounded-2xl shadow-md h-72" data-category="paint">
+                    <img src="https://images.unsplash.com/photo-1615873968403-89e068629265?auto=format&fit=crop&w=800&q=80"
+                         onerror="this.src='https://placehold.co/800x600/0f172a/c59d5f?text=بانوهات+وفوم+جداري'"
+                         alt="بانوهات وفوم جداري" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-navy/90 via-navy/30 to-transparent flex flex-col justify-end p-5 text-white">
+                        <span class="text-xs text-gold-light font-semibold">دهانات وديكور</span>
+                        <h3 class="text-lg font-bold">إطارات الفوم والبانوهات الكلاسيكية</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Articles & Tips Section -->
+    <section id="articles" class="py-20 bg-cream">
+        <div class="container mx-auto px-4">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-gold font-bold text-sm tracking-wider">دليل الديكور</span>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-navy mt-2 mb-4">مقالات ونصائح الديكور</h2>
+                <div class="w-20 h-1 bg-gold mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Article 1 -->
+                <article class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition flex flex-col">
+                    <img src="https://images.unsplash.com/photo-1600210491892-03d54c0aaf87?auto=format&fit=crop&w=600&q=80"
+                         onerror="this.src='https://placehold.co/600x400/0f172a/c59d5f?text=ألوان+الدهانات+2026'"
+                         alt="أفضل ألوان الدهانات" class="w-full h-44 object-cover">
+                    <div class="p-5 flex flex-col flex-grow">
+                        <span class="text-xs text-gold font-bold mb-1">دهانات وديكور</span>
+                        <h3 class="text-lg font-bold text-navy mb-2">أفضل ألوان الدهانات العصرية للصالات والمجالس</h3>
+                        <p class="text-gray-600 text-sm mb-4 flex-grow">تعرف على الدرجات الهادئة مثل الجريج والبيج الكريمي التي تمنح منزلك اتساعاً وفخامة...</p>
+                        <button onclick="openArticle(0)" class="text-navy font-bold text-sm hover:text-gold flex items-center gap-1 transition">
+                            اقرأ المقال كاملاً <i class="fa-solid fa-arrow-left text-xs"></i>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Article 2 -->
+                <article class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition flex flex-col">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=600&q=80"
+                         onerror="this.src='https://placehold.co/600x400/0f172a/c59d5f?text=أسرار+الجبس+بورد'"
+                         alt="نصائح تركيب الجبس بورد" class="w-full h-44 object-cover">
+                    <div class="p-5 flex flex-col flex-grow">
+                        <span class="text-xs text-gold font-bold mb-1">جبس بورد</span>
+                        <h3 class="text-lg font-bold text-navy mb-2">كيف تختار تصميم الجبس بورد المناسب لارتفاع السقف؟</h3>
+                        <p class="text-gray-600 text-sm mb-4 flex-grow">دليلك لاختيار الأسقف المعلقة السادة أو المزودة بالإضاءة المخفية دون تضييق المكان...</p>
+                        <button onclick="openArticle(1)" class="text-navy font-bold text-sm hover:text-gold flex items-center gap-1 transition">
+                            اقرأ المقال كاملاً <i class="fa-solid fa-arrow-left text-xs"></i>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Article 3 -->
+                <article class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition flex flex-col">
+                    <img src="https://images.unsplash.com/photo-1616137466211-f939a420be84?auto=format&fit=crop&w=600&q=80"
+                         onerror="this.src='https://placehold.co/600x400/0f172a/c59d5f?text=تصميم+المجالس'"
+                         alt="تصميم المجالس العربية" class="w-full h-44 object-cover">
+                    <div class="p-5 flex flex-col flex-grow">
+                        <span class="text-xs text-gold font-bold mb-1">مجالس وقواعد</span>
+                        <h3 class="text-lg font-bold text-navy mb-2">أسرار تنسيق المجالس والقواعد بالمدينة المنورة</h3>
+                        <p class="text-gray-600 text-sm mb-4 flex-grow">كيف تجمع بين الأصالة العربية واللمسة العصرية المريحة في مجلس استقبال الضيوف...</p>
+                        <button onclick="openArticle(2)" class="text-navy font-bold text-sm hover:text-gold flex items-center gap-1 transition">
+                            اقرأ المقال كاملاً <i class="fa-solid fa-arrow-left text-xs"></i>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Article 4 -->
+                <article class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition flex flex-col">
+                    <img src="https://images.unsplash.com/photo-1618220179428-22790b461013?auto=format&fit=crop&w=600&q=80"
+                         onerror="this.src='https://placehold.co/600x400/0f172a/c59d5f?text=بديل+الرخام+والخشب'"
+                         alt="بديل الرخام والخشب" class="w-full h-44 object-cover">
+                    <div class="p-5 flex flex-col flex-grow">
+                        <span class="text-xs text-gold font-bold mb-1">ديكورات حديثة</span>
+                        <h3 class="text-lg font-bold text-navy mb-2">مزايا بديل الرخام وبديل الخشب في تجديد الجدران</h3>
+                        <p class="text-gray-600 text-sm mb-4 flex-grow">لماذا أصبح بديل الرخام والخشب الخيار الأول لخلفيات التلفزيون والمداخل الفاخرة؟</p>
+                        <button onclick="openArticle(3)" class="text-navy font-bold text-sm hover:text-gold flex items-center gap-1 transition">
+                            اقرأ المقال كاملاً <i class="fa-solid fa-arrow-left text-xs"></i>
+                        </button>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-navy text-white">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <span class="text-gold font-bold text-sm tracking-wider">تواصل معنا</span>
+                    <h2 class="text-3xl md:text-4xl font-extrabold mt-2 mb-5">احجز موعد معاينة أو اطلب تسعيرة مجانية</h2>
+                    <p class="text-gray-300 leading-relaxed mb-8">
+                        نخدم جميع أحياء المدينة المنورة بسرعة ودقة في المواعيد. أرسل تفاصيل طلبك أو اتصل بنا مباشرة وسيقوم فريقنا بالرد عليك فوراً.
+                    </p>
+                    <div class="space-y-4">
+                        <a href="tel:0594469573" class="flex items-center gap-4 bg-navy-light p-4 rounded-xl border border-gold/20 hover:border-gold transition">
+                            <div class="w-12 h-12 rounded-lg bg-gold text-navy flex items-center justify-center text-xl">
+                                <i class="fa-solid fa-phone-volume"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs text-gray-400">الاتصال المباشر</p>
+                                <p class="text-lg font-bold" dir="ltr">0594469573</p>
+                            </div>
+                        </a>
+                        <a href="https://wa.me/966594469573" target="_blank" rel="noopener" class="flex items-center gap-4 bg-navy-light p-4 rounded-xl border border-emerald-500/30 hover:border-emerald-500 transition">
+                            <div class="w-12 h-12 rounded-lg bg-emerald-600 text-white flex items-center justify-center text-2xl">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs text-gray-400">مراسلة واتساب</p>
+                                <p class="text-lg font-bold" dir="ltr">+966 59 446 9573</p>
+                            </div>
+                        </a>
+                        <div class="flex items-center gap-4 bg-navy-light p-4 rounded-xl border border-gold/20">
+                            <div class="w-12 h-12 rounded-lg bg-gold/20 text-gold flex items-center justify-center text-xl">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs text-gray-400">نطاق العمل</p>
+                                <p class="text-lg font-bold">المدينة المنورة وجميع أحيائها</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Form -->
+                <div class="bg-white text-navy rounded-2xl p-8 shadow-2xl">
+                    <h3 class="text-2xl font-bold mb-6">طلب عرض سعر سريع</h3>
+                    <form id="quote-form" class="space-y-4">
+                        <div>
+                            <label class="block text-sm font-bold mb-1">الاسم الكريم</label>
+                            <input type="text" id="client-name" required placeholder="مثال: أبو محمد" class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:border-gold focus:outline-none">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold mb-1">نوع الخدمة المطلوبة</label>
+                            <select id="client-service" class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:border-gold focus:outline-none bg-white">
+                                <option value="تركيب جبس بورد وأسقف معلقة">تركيب جبس بورد وأسقف معلقة</option>
+                                <option value="تصميم وتنفيذ مجالس وقواعد">تصميم وتنفيذ مجالس وقواعد</option>
+                                <option value="دهانات داخلية وخارجية">دهانات داخلية وخارجية</option>
+                                <option value="بديل الرخام والخشب والفوم">بديل الرخام والخشب والفوم</option>
+                                <option value="تشطيب وديكور متكامل">تشطيب وديكور متكامل</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold mb-1">تفاصيل إضافية (الحي / المساحة)</label>
+                            <textarea id="client-details" rows="3" placeholder="اكتب اسم الحي والمساحة التقريبية إن وجدت..." class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:border-gold focus:outline-none"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-gold hover:bg-gold-dark text-navy font-bold py-3.5 rounded-xl flex items-center justify-center gap-2 transition shadow-lg">
+                            <i class="fa-brands fa-whatsapp text-xl"></i>
+                            إرسال الطلب عبر الواتساب
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-navy-dark text-gray-400 py-8 text-center text-sm border-t border-gold/10">
+        <div class="container mx-auto px-4">
+            <p>© 2026 <span class="text-gold font-bold">لمسات المدينة للديكور والجبس بورد والمجالس</span> - المدينة المنورة. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <!-- Floating Action Buttons (Call & WhatsApp) -->
+    <div class="fixed bottom-5 left-5 z-50 flex flex-col gap-3">
+        <a href="tel:0594469573" title="اتصل بنا الآن" class="pulse-gold w-14 h-14 rounded-full bg-gold hover:bg-gold-dark text-navy flex items-center justify-center text-2xl shadow-xl transition">
+            <i class="fa-solid fa-phone"></i>
+        </a>
+        <a href="https://wa.me/966594469573" target="_blank" rel="noopener" title="تواصل واتساب" class="w-14 h-14 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white flex items-center justify-center text-3xl shadow-xl transition">
+            <i class="fa-brands fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <!-- Article Modal -->
+    <div id="article-modal" class="hidden fixed inset-0 z-50 bg-navy/80 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-2xl w-full max-h-[85vh] overflow-y-auto shadow-2xl p-6 md:p-8 relative">
+            <button onclick="closeArticle()" class="absolute top-4 left-4 w-9 h-9 rounded-full bg-gray-100 hover:bg-gold text-navy flex items-center justify-center transition" aria-label="إغلاق">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+            <span id="modal-category" class="text-xs font-bold text-gold"></span>
+            <h3 id="modal-title" class="text-2xl font-extrabold text-navy mt-1 mb-4"></h3>
+            <div id="modal-content" class="text-gray-700 leading-relaxed space-y-3 text-sm md:text-base"></div>
+            <div class="mt-6 pt-5 border-t border-gray-200 flex flex-wrap gap-3 justify-between items-center">
+                <p class="text-sm font-bold text-navy">هل تريد استشارة مجانية لمنزلك؟</p>
+                <a href="tel:0594469573" class="bg-gold hover:bg-gold-dark text-navy font-bold px-5 py-2.5 rounded-xl text-sm flex items-center gap-2 transition">
+                    <i class="fa-solid fa-phone"></i> <span dir="ltr">0594469573</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Mobile Menu Toggle
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Portfolio Filter
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const portfolioItems = document.querySelectorAll('.portfolio-item');
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => {
+                    b.classList.remove('active', 'bg-navy', 'text-white');
+                    b.classList.add('bg-gray-100', 'text-navy');
+                });
+                btn.classList.add('active', 'bg-navy', 'text-white');
+                btn.classList.remove('bg-gray-100', 'text-navy');
+
+                const filter = btn.getAttribute('data-filter');
+                portfolioItems.forEach(item => {
+                    if (filter === 'all' || item.getAttribute('data-category') === filter) {
+                        item.classList.remove('hidden');
+                    } else {
+                        item.classList.add('hidden');
+                    }
+                });
+            });
+        });
+
+        // Articles Data
+        const articlesData = [
+            {
+                category: "دهانات وديكور",
+                title: "أفضل ألوان الدهانات العصرية للصالات والمجالس",
+                content: `
+                    <p>يُعد اختيار لون الدهان الخطوة الأهم في إبراز جمال الأثاث والجبس بورد. في الفترة الحالية تتصدر الألوان الهادئة والدافئة مثل <strong>الجريج الفاتح</strong>، <strong>البيج الكريمي</strong>، و<strong>الأوف وايت</strong> قائمة الألوان الأكثر طلباً في المدينة المنورة.</p>
+                    <p>تتميز هذه الألوان بقدرتها على عكس الإضاءة الطبيعية والصناعية مما يعطي إحساساً بالاتساع والراحة النفسية، كما أنها تتناغم بسهولة مع الإطارات الذهبية (الاستيل) وبديل الخشب.</p>
+                    <p><strong>نصيحتنا:</strong> احرص دائماً على تجربة عينة صغيرة من اللون على الجدار ومشاهدتها في إضاءة النهار والليل قبل اعتماد الدهان بالكامل.</p>
+                `
+            },
+            {
+                category: "جبس بورد",
+                title: "كيف تختار تصميم الجبس بورد المناسب لارتفاع السقف؟",
+                content: `
+                    <p>عند تصميم الأسقف المعلقة بالجبس بورد، يجب مراعاة ارتفاع السقف الأصلي ومساحة الغرفة. إذا كان السقف منخفضاً نسبياً، يُفضل استخدام <strong>التصاميم البسيطة المسطحة</strong> مع إضاءة مخفية (مجرى لايت أو بيت نور ناعم) على الأطراف فقط.</p>
+                    <p>أما في الصالات والمجالس ذات الأسقف العالية، فيمكن تنفيذ مستويين مع توزيع متوازن للسبوت لايت والنجف الفاخر لإبراز فخامة المكان.</p>
+                `
+            },
+            {
+                category: "مجالس وقواعد",
+                title: "أسرار تنسيق المجالس والقواعد بالمدينة المنورة",
+                content: `
+                    <p>المجلس هو واجهة البيت ومكان استقبال الضيوف، لذا فإن التوازن بين <strong>الراحة العملية</strong> و<strong>المظهر الفاخر</strong> هو الأساس. ننصح باختيار ألوان متناسقة بين القواعد والسجاد والستائر، مع إضافة لمسات ديكورية على الجدران مثل البانوهات أو بديل الرخام خلف الكنب الرئيسي.</p>
+                `
+            },
+            {
+                category: "ديكورات حديثة",
+                title: "مزايا بديل الرخام وبديل الخشب في تجديد الجدران",
+                content: `
+                    <p>أصبحت ألواح <strong>بديل الرخام</strong> و<strong>بديل الخشب</strong> من أسرع وأجمل الحلول لتجديد المداخل وخلفيات التلفزيون، حيث تتميز بمقاومتها للرطوبة والحرارة، وسهولة تنظيفها، وتنوع أشكالها وألوانها، مع تكلفة أقل بكثير من الرخام والخشب الطبيعي.</p>
+                `
+            }
+        ];
+
+        function openArticle(index) {
+            const art = articlesData[index];
+            document.getElementById('modal-category').textContent = art.category;
+            document.getElementById('modal-title').textContent = art.title;
+            document.getElementById('modal-content').innerHTML = art.content;
+            document.getElementById('article-modal').classList.remove('hidden');
+        }
+
+        function closeArticle() {
+            document.getElementById('article-modal').classList.add('hidden');
+        }
+
+        // Quote Form to WhatsApp
+        document.getElementById('quote-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('client-name').value.trim();
+            const service = document.getElementById('client-service').value;
+            const details = document.getElementById('client-details').value.trim();
+
+            const message = `السلام عليكم، أنا ${name}%0Aأرغب في الاستفسار عن خدمة: ${service}%0A${details ? 'التفاصيل: ' + details : ''}`;
+            const whatsappUrl = `https://wa.me/966594469573?text=${message}`;
+            window.open(whatsappUrl, '_blank');
+        });
+    </script>
+</body>
+</html>
